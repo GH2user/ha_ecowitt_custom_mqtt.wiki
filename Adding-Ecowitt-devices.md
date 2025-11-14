@@ -2,7 +2,7 @@ For each Ecowitt device you want to use with MQTT we need to add a file to the p
 
 > [!TIP]
 > Start with the Gateway file (either gw2000.yaml or gw3000.yaml)
-> but read the section on the Gateway device file first (you need to make a change to it!
+> but read the section on the Gateway device file first (you need to make a change to it!)
 
 ## using the File Editor
 - open the specific device file (gw2000.yaml) into a PC text editor like Notepad, Notepad++ or ...
