@@ -1,7 +1,7 @@
 If this is your first device then please read the first three general information topics and then start the setup from point 4 onwards.
 > [!TIP]
-> It is advised to start with adding the Gateway device first
-> All other devices can be added as appropriate
+> It is advised to start with adding the Gateway device first at step 6.
+> All other devices can be added as appropriate.
 
 1. [Home](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki)
 1. [MQTT info](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki/MQTT-system)
