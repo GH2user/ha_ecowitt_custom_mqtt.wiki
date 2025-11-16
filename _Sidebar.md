@@ -9,4 +9,4 @@ If this is your first device then please read the first three general informatio
 1. [Setup Gateway](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki/Setup-Gateway)
 1. [Setup Packages](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki/Setup-Packages)
 1. [Add Gateway](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki/Add-Gateway-(GW2000-or-GW3000))
-
+1. [Add WH40 Rainfall Collector](https://github.com/GH2user/ha_ecowitt_custom_mqtt/wiki/Add-WH40-Rainfall-Collector)
