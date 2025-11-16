@@ -1,3 +1,4 @@
+![GW2000 MQTT device list](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gateway-icons-L.jpg)
 ### Setup
 Adding the Gateway should be the first device added when using the custom MQTT-server.
 All other devices you have are routed through the gateway, so if this doesn't work the others won't work either.
