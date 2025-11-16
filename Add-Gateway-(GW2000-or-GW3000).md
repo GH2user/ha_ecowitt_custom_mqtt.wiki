@@ -14,10 +14,10 @@ After this is done you can follow the process as described in section 3 to get t
 ### Started
 After Home Assistant has restarted you can go to the MQTT Device list: Settings - Integrations - MQTT
 It should show an entry named Ecowitt and the GWx000 Gateway device with 14 entities.
-![GW2000 MQTT device list](images/gw2000-mqtt-list.jpg)
+![GW2000 MQTT device list](https://github.com/GH2user/ha_ecowitt_custom_mqtt/tree/main/images/gw2000-mqtt-list.jpg)
 
-Clicking on this entry will take yoy to the device page.
-![GW2000 MQTT device page](images/gw2000-mqtt-page.jpg)
+Clicking on this entry will take you to the device page.
+![GW2000 MQTT device page](https://github.com/GH2user/ha_ecowitt_custom_mqtt/images/gw2000-mqtt-page.jpg)
 
 - In the 'Device Info' section the blue coloured 'Cogwheel Visit link' which will take you to the actual Ecowitt device settings directly.
 - The 'Sensors' section shows the available sensors and the calculated 'Indoor Dewpoint'.
