@@ -13,11 +13,12 @@ After this is done you can follow the process as described in section 3 to get t
 
 ### Started
 After Home Assistant has restarted you can go to the MQTT Device list: Settings - Integrations - MQTT
-It should show an entry named Ecowitt and the GWx000 Gateway device with 14 entities.
-![GW2000 MQTT device list](https://github.com/GH2user/ha_ecowitt_custom_mqtt/tree/main/images/gw2000-mqtt-list.jpg)
+It should show an entry named Ecowitt and the GWx000 Gateway device with 14 entities.  
+![GW2000 MQTT device list](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-mqtt-list.jpg)
+
 
 Clicking on this entry will take you to the device page.
-![GW2000 MQTT device page](https://github.com/GH2user/ha_ecowitt_custom_mqtt/images/gw2000-mqtt-page.jpg)
+![GW2000 MQTT device page](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-mqtt-page.jpg)
 
 - In the 'Device Info' section the blue coloured 'Cogwheel Visit link' which will take you to the actual Ecowitt device settings directly.
 - The 'Sensors' section shows the available sensors and the calculated 'Indoor Dewpoint'.
@@ -32,9 +33,11 @@ Clicking on this entry will take you to the device page.
 
 
 ### Dashboard
-I prefer smaller buttons with an icon which represents the value shown in relation to a heading text if needed as it takes up less space. Below are samples of using the button-card, entities-card and tiles-card.
+I prefer smaller buttons with an icon which represents the value shown in relation to a heading text if needed as it takes up less space. Below are samples of using the button-card, entities-card and tiles-card.  
 
-![Dashboard using buttons](images/gw2000-dash-buttons.jpg)
-![Dashboard using entities](images/gw2000-dash-entities.jpg)
-![Dashboard using tiles](images/gw2000-dash-tiles.jpg)
 
+![Dashboard using buttons](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-buttons.jpg)  
+![Dashboard using entities](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-entities.jpg)  
+![Dashboard using tiles](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-tiles.jpg)   
+  
+Note that the sensor names are shown with the Ecowitt prefix, this can now be easily changed in the settings of the card but needs to be done for each sensor.
