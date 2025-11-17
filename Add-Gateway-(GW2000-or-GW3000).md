@@ -37,8 +37,14 @@ Clicking on this entry will take you to the device page.
 I prefer smaller buttons with an icon which represents the value shown in relation to a heading text if needed as it takes up less space. Below are samples of using the button-card, entities-card and tiles-card.  
 
 
-![Dashboard using buttons](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-buttons.jpg)  
-![Dashboard using entities](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-entities.jpg)  
+![Dashboard using buttons](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-buttons.jpg)
+
+***
+
+![Dashboard using entities](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-entities.jpg)
+
+***
+ 
 ![Dashboard using tiles](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/gw2000-dash-tiles.jpg)   
   
 Note that the sensor names are shown with the Ecowitt prefix, this can now be easily changed in the settings of the card but needs to be done for each sensor.
