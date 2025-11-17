@@ -18,8 +18,8 @@ Clicking on this entry will take you to the device page.
 ![GW2000 MQTT device page](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-mqtt-page.jpg)
 
 - In the 'Device Info' section the blue coloured 'Ecowitt' which will take you to the Gateway device.
-- The 'Sensors' section shows the available sensors and the calculated 'Rain Status (Slow)'. This sensor is not standard available as it only starts when a full bucket of rain is measured. You can activate by clickingonit and go the setting, click ENABLED and UPDATE. It will show up after a while  ![HW40 enabled rain status](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-rain-status-enabled.jpg)
-- The 'Diagnostic' section shows the battery sensor with the voltage. I also included a binary on/off sensor which will go to LOW battery at 40%. The batteries drain very quick from 100% to 20% (1.5days for me last week in november) hence an earlier warning. 
+- The 'Sensors' section shows the available sensors and the calculated 'Rain Status (Slow)'. This sensor is not standard available as it only starts when a full bucket of rain is measured. You can activate by clicking on it and go the setting, click ENABLED and UPDATE. It will show up after a while  ![HW40 enabled rain status](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-rain-status-enabled.jpg)
+- The 'Diagnostic' section shows the battery sensor with the voltage. I also included a binary on/off sensor which will go to LOW battery at 40%. The batteries drain very quick from 100% to 20% (1.5days for me last week, in november) hence an earlier warning. 
 
 
 ### Settings applied
@@ -33,8 +33,14 @@ Clicking on this entry will take you to the device page.
 I prefer smaller buttons with an icon which represents the value shown in relation to a heading text if needed as it takes up less space. Below are samples of using the button-card, entities-card and tiles-card.  
 
 
-![Dashboard using buttons](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-dash-buttons.jpg)  
-![Dashboard using entities](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-dash-entities.jpg)  
+![Dashboard using buttons](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-dash-buttons.jpg)
+
+***
+
+![Dashboard using entities](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-dash-entities.jpg)
+
+***
+ 
 ![Dashboard using tiles](https://raw.github.com/GH2user/ha_ecowitt_custom_mqtt/master/images/wh40-dash-tiles.jpg)   
   
 Note that the sensor names are shown with the Ecowitt prefix, this can be easily changed in the settings of the card but needs to be done for each sensor.
